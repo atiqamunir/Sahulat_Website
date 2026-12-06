@@ -1,0 +1,64 @@
+.my-bookings-heading {
+    background: #EAF5ED;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.my-bookings-heading h1 {
+    color: #0F2A4A;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.my-bookings-heading p {
+    color: #2B3644;
+}
+
+.my-bookings-section {
+    padding: 40px 7%;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.booking-card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #ddd;
+    border: 1px solid #E8EEE9;
+}
+
+.booking-card h2 {
+    color: #0F2A4A;
+    margin: 15px 0;
+}
+
+.booking-card p {
+    color: #687586;
+    margin: 10px 0;
+}
+
+.booking-card h3 {
+    color: #1E7A3E;
+    margin-top: 15px;
+}
+
+.booking-status {
+    background: #E7F4EA;
+    color: #1E7A3E;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.pending {
+    background: #FFF3D6;
+    color: #946200;
+}
+
+@media (max-width: 700px) {
+    .my-bookings-section {
+        grid-template-columns: 1fr;
+    }
+}

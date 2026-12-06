@@ -1,0 +1,71 @@
+.booking-heading {
+    background: #EAF5ED;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.booking-heading h1 {
+    color: #0F2A4A;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.booking-heading p {
+    color: #2B3644;
+}
+
+.booking-section {
+    padding: 40px 20px;
+}
+
+.booking-form {
+    max-width: 650px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 15px #ddd;
+}
+
+.booking-form h2 {
+    color: #0F2A4A;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.booking-form label {
+    display: block;
+    color: #2B3644;
+    margin: 12px 0 7px;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+.booking-form textarea {
+    height: 85px;
+    resize: vertical;
+}
+
+.booking-form button {
+    width: 100%;
+    background: #1E7A3E;
+    color: white;
+    border: none;
+    padding: 13px;
+    margin-top: 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.booking-form button:hover {
+    background: #0F2A4A;
+}
